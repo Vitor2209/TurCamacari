@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\admin\\Downloads\\TurCamacari\\TurCamacari\\TurCamacari\\TurCamacari.csproj": {}
+    "C:\\Users\\admin\\Documents\\GitHub\\TurCamacari\\TurCamacari.csproj": {}
   },
   "projects": {
-    "C:\\Users\\admin\\Downloads\\TurCamacari\\TurCamacari\\TurCamacari\\TurCamacari.csproj": {
+    "C:\\Users\\admin\\Documents\\GitHub\\TurCamacari\\TurCamacari.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\admin\\Downloads\\TurCamacari\\TurCamacari\\TurCamacari\\TurCamacari.csproj",
+        "projectUniqueName": "C:\\Users\\admin\\Documents\\GitHub\\TurCamacari\\TurCamacari.csproj",
         "projectName": "TurCamacari",
-        "projectPath": "C:\\Users\\admin\\Downloads\\TurCamacari\\TurCamacari\\TurCamacari\\TurCamacari.csproj",
+        "projectPath": "C:\\Users\\admin\\Documents\\GitHub\\TurCamacari\\TurCamacari.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\admin\\Downloads\\TurCamacari\\TurCamacari\\TurCamacari\\obj\\",
+        "outputPath": "C:\\Users\\admin\\Documents\\GitHub\\TurCamacari\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config"

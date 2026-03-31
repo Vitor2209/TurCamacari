@@ -1,5 +1,79 @@
-node_modules
-# Keep environment variables out of version control
-.env
+# =========================
+# NODE / BACKEND
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-/generated/prisma
+# ENV (NUNCA SUBIR)
+.env
+.env.*
+!.env.example
+
+# =========================
+# PRISMA
+# =========================
+prisma/migrations/*
+!prisma/migrations/.gitkeep
+
+# =========================
+# BUILD / DIST
+# =========================
+dist/
+build/
+out/
+
+# =========================
+# LOGS
+# =========================
+logs/
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VS / VISUAL STUDIO
+# =========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# ASP.NET
+# =========================
+bin/
+obj/
+
+# =========================
+# VSCODE
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# =========================
+# SECRETS
+# =========================
+*.pfx
+*.key
+*.pem
+
+# =========================
+# TEMP
+# =========================
+tmp/
+temp/
+
+# =========================
+# CACHE
+# =========================
+.cache/
