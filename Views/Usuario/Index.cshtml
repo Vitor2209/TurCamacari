@@ -1,0 +1,58 @@
+﻿@{
+    ViewData["Title"] = "Área do Usuário";
+    Layout = "_Layout";
+}
+
+
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold">Área do Usuário</h1>
+        <p class="text-muted">
+            Gerencie seus favoritos, feedbacks e conquistas no TurCamacari.
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Favoritos</h5>
+                    <p class="text-muted">
+                        Veja os lugares e roteiros que você salvou.
+                    </p>
+                    <a asp-controller="Usuario" asp-action="Favoritos" class="btn btn-primary mt-auto">
+                        Acessar
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Meus Feedbacks</h5>
+                    <p class="text-muted">
+                        Acompanhe as avaliações e comentários que você já fez.
+                    </p>
+                    <a asp-controller="Usuario" asp-action="MeusFeedbacks" class="btn btn-primary mt-auto">
+                        Acessar
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Minhas Conquistas</h5>
+                    <p class="text-muted">
+                        Veja seu progresso, pontos e recompensas.
+                    </p>
+                    <a asp-controller="Usuario" asp-action="ConquistasUsuario" class="btn btn-primary mt-auto">
+                        Acessar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

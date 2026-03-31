@@ -1,0 +1,77 @@
+﻿@{
+    ViewData["Title"] = "Registro";
+}
+
+<script>
+alert("CADASTRO JS FUNCIONANDO");
+</script>
+<div class="auth-container">
+    <form id="registerForm">
+        <h3 class="auth-title">Criar Conta</h3>
+
+        <div class="form-group mb-3">
+            <label class="form-label">Nome</label>
+            <input id="name" class="form-control" type="text" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label class="form-label">E-mail</label>
+            <input id="email" class="form-control" type="email" required />
+        </div>
+
+        <div class="form-group mb-3">
+            <label class="form-label">Senha</label>
+            <input id="password" class="form-control" type="password" required />
+        </div>
+
+        <button type="submit" class="btn btn-warning w-100">Cadastrar</button>
+
+        <div class="auth-footer mt-3 text-center">
+            <p>Já tem conta? <a href="/Entrar/Login">Entrar</a></p>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const form = document.getElementById("registerForm");
+
+    form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        const data = {
+            name: document.getElementById("name").value,
+            email: document.getElementById("email").value,
+            password: document.getElementById("password").value
+        };
+
+        try {
+            const response = await fetch("http://localhost:3000/auth/register", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(data)
+            });
+
+            const result = await response.json();
+
+            if (!response.ok) {
+                alert(result.error || "Erro no cadastro ❌");
+                return;
+            }
+
+            alert("Conta criada com sucesso ✅");
+
+            // redireciona pro login
+            window.location.href = "/Entrar/Login";
+
+        } catch (error) {
+            console.error(error);
+            alert("Erro ao conectar com servidor ❌");
+        }
+    });
+});
+</script>
+}

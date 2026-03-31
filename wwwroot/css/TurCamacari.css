@@ -1,0 +1,371 @@
+/* =========================================
+   HOME - HERO
+========================================= */
+.home-hero {
+    background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+    color: #ffffff;
+    padding: 130px 0 90px;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(255,255,255,0.18), transparent 35%),
+                radial-gradient(circle at bottom left, rgba(255,255,255,0.10), transparent 30%);
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    backdrop-filter: blur(6px);
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.15;
+    margin-top: 18px;
+    margin-bottom: 16px;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.92);
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================
+   BUSCA HERO
+========================================= */
+.hero-search-card {
+    margin-top: 32px;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 18px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+}
+
+.hero-input {
+    min-height: 54px;
+    border-radius: 999px;
+    border: 1px solid #dfe5ec;
+    padding: 0 20px;
+    font-size: 0.98rem;
+    box-shadow: none !important;
+}
+
+.hero-input:focus {
+    border-color: #86b7fe;
+}
+
+.btn-hero-search {
+    min-height: 54px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.98rem;
+}
+
+/* =========================================
+   TAGS HERO
+========================================= */
+.hero-tags {
+    margin-top: 26px;
+}
+
+.hero-tags .badge {
+    padding: 10px 14px;
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================================
+   BLOCOS DE SEÇÃO
+========================================= */
+.section-clean {
+    padding: 80px 0;
+}
+
+.section-alt {
+    background: #ffffff;
+}
+
+.section-head {
+    max-width: 760px;
+    margin: 0 auto 42px;
+}
+
+.section-kicker {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 14px;
+}
+
+.section-text {
+    font-size: 1rem;
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   BOX DE DESTAQUE / SOBRE
+========================================= */
+.highlight-box {
+    background: #ffffff;
+    border: 1px solid #e9edf2;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.highlight-box ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.highlight-box li {
+    color: #4b5563;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.highlight-box li:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   CARDS TURÍSTICOS
+========================================= */
+.tour-card {
+    background: #ffffff;
+    border: 1px solid #e9edf2;
+    border-radius: 22px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    height: 100%;
+}
+
+.tour-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.10);
+}
+
+.tour-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.tour-card-img.large {
+    height: 250px;
+}
+
+.tour-card-body {
+    padding: 22px 20px;
+}
+
+.tour-card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+.tour-card-text {
+    font-size: 0.95rem;
+    color: #6b7280;
+    line-height: 1.75;
+    margin-bottom: 18px;
+}
+
+/* =========================================
+   BOTÕES DA HOME
+========================================= */
+.btn-outline-gold {
+    border: 1px solid #c8a35f;
+    color: #c8a35f;
+    background: transparent;
+    border-radius: 999px;
+    font-weight: 600;
+    padding: 10px 18px;
+    transition: all 0.25s ease;
+}
+
+.btn-outline-gold:hover {
+    background: #c8a35f;
+    color: #ffffff;
+    border-color: #c8a35f;
+}
+
+.btn-gold {
+    background: #c8a35f;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-weight: 600;
+    padding: 10px 18px;
+    transition: all 0.25s ease;
+}
+
+.btn-gold:hover {
+    background: #b8934e;
+    color: #ffffff;
+}
+
+/* =========================================
+   AJUSTES DE ESPAÇAMENTO
+========================================= */
+#sobre,
+#praias,
+#pontos,
+#destaques {
+    scroll-margin-top: 100px;
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+@media (max-width: 991.98px) {
+    .home-hero {
+        padding: 115px 0 75px;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .section-title {
+        font-size: 1.85rem;
+    }
+
+    .tour-card-img,
+    .tour-card-img.large {
+        height: 210px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .home-hero {
+        padding: 105px 0 65px;
+    }
+
+    .hero-title {
+        font-size: 2.1rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .hero-search-card {
+        padding: 14px;
+        border-radius: 20px;
+    }
+
+    .section-clean {
+        padding: 65px 0;
+    }
+
+    .section-title {
+        font-size: 1.65rem;
+    }
+
+    .section-text {
+        font-size: 0.96rem;
+    }
+
+    .tour-card-img,
+    .tour-card-img.large {
+        height: 220px;
+    }
+
+    .tour-card-body {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .home-hero {
+        padding: 95px 0 55px;
+    }
+
+    .hero-badge {
+        font-size: 0.78rem;
+        padding: 7px 13px;
+    }
+
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .hero-input,
+    .btn-hero-search {
+        min-height: 50px;
+        font-size: 0.95rem;
+    }
+
+    .section-clean {
+        padding: 55px 0;
+    }
+
+    .section-kicker {
+        font-size: 0.78rem;
+    }
+
+    .section-title {
+        font-size: 1.45rem;
+    }
+
+    .tour-card-img,
+    .tour-card-img.large {
+        height: 200px;
+    }
+
+    .tour-card-title {
+        font-size: 1.05rem;
+    }
+
+    .tour-card-text {
+        font-size: 0.92rem;
+    }
+}

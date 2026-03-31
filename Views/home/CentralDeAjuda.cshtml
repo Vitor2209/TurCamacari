@@ -1,0 +1,214 @@
+﻿@{
+    ViewData["Title"] = "Central de Ajuda - TurCamaçari";
+
+    var faqs = new[]
+    {
+        new
+        {
+            Pergunta = "Como encontro praias e pontos turísticos no portal?",
+            Resposta = "Você pode acessar o menu principal e navegar pelas seções de Praias, Pontos Turísticos e Rotas. Também é possível usar a busca da página inicial para localizar conteúdos com mais rapidez."
+        },
+        new
+        {
+            Pergunta = "Preciso criar conta para navegar no site?",
+            Resposta = "Não. O portal pode ser consultado livremente. Porém, alguns recursos futuros podem exigir cadastro, como salvar favoritos, montar roteiros personalizados e acompanhar histórico de uso."
+        },
+        new
+        {
+            Pergunta = "Como entro em contato com a equipe do TurCamaçari?",
+            Resposta = "Você pode utilizar a página de Contato, enviar e-mail, falar pelo telefone informado ou acompanhar as redes sociais oficiais para receber novidades e orientações."
+        },
+        new
+        {
+            Pergunta = "As informações do portal são atualizadas com frequência?",
+            Resposta = "O objetivo do portal é manter informações turísticas organizadas e acessíveis. Alguns conteúdos podem ser ajustados e ampliados com o tempo para oferecer uma experiência mais completa."
+        },
+        new
+        {
+            Pergunta = "Como posso relatar erro, sugestão ou problema no site?",
+            Resposta = "Na página de Contato, você pode enviar sua mensagem com o assunto desejado. Sugestões, dúvidas e problemas técnicos podem ser encaminhados por lá para análise da equipe."
+        },
+        new
+        {
+            Pergunta = "Posso usar o portal no celular?",
+            Resposta = "Sim. O TurCamaçari foi pensado para funcionar também em telas menores, permitindo navegação por celular, tablet e computador."
+        }
+    };
+}
+
+<section class="help-hero">
+    <div class="container">
+        <div class="help-hero-content text-center">
+            <span class="help-badge">Suporte e orientações</span>
+            <h1 class="help-title">Central de Ajuda</h1>
+            <p class="help-subtitle">
+                Encontre respostas para dúvidas frequentes, orientações de uso do portal
+                e canais de atendimento da equipe TurCamaçari.
+            </p>
+
+            <div class="help-search-box mt-4">
+                <input type="text" class="form-control help-search-input" placeholder="Pesquise uma dúvida, assunto ou palavra-chave" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="help-section py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <div class="help-sidebar-card h-100">
+                    <h3 class="help-card-title">Atendimento rápido</h3>
+                    <p class="help-card-text">
+                        Caso você não encontre sua resposta aqui, utilize nossos canais de atendimento.
+                    </p>
+
+                    <div class="help-contact-item">
+                        <div class="help-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h6>Telefone</h6>
+                            <p>(71) 3456-7890</p>
+                        </div>
+                    </div>
+
+                    <div class="help-contact-item">
+                        <div class="help-icon">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h6>WhatsApp</h6>
+                            <p>(71) 99999-1234</p>
+                        </div>
+                    </div>
+
+                    <div class="help-contact-item">
+                        <div class="help-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h6>E-mail</h6>
+                            <p>ajuda@turcamacari.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="help-contact-item">
+                        <div class="help-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h6>Horário</h6>
+                            <p>Segunda a sexta, das 08h às 17h</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="help-main-card">
+                    <div class="section-head mb-4">
+                        <span class="section-kicker">Dúvidas frequentes</span>
+                        <h2 class="section-title">Perguntas mais comuns</h2>
+                        <p class="section-text">
+                            Veja abaixo algumas respostas rápidas sobre navegação, uso do portal e atendimento.
+                        </p>
+                    </div>
+
+                    <div class="accordion help-accordion" id="faqAccordion">
+                        @for (int i = 0; i < faqs.Length; i++)
+                        {
+                            <div class="accordion-item help-accordion-item">
+                                <h2 class="accordion-header" id="heading-@i">
+                                    <button class="accordion-button @(i == 0 ? "" : "collapsed")"
+                                            type="button"
+                                            data-bs-toggle="collapse"
+                                            data-bs-target="#collapse-@i"
+                                            aria-expanded="@(i == 0 ? "true" : "false")"
+                                            aria-controls="collapse-@i">
+                                        @faqs[i].Pergunta
+                                    </button>
+                                </h2>
+                                <div id="collapse-@i"
+                                     class="accordion-collapse collapse @(i == 0 ? "show" : "")"
+                                     aria-labelledby="heading-@i"
+                                     data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        @faqs[i].Resposta
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="help-section-alt py-5">
+    <div class="container">
+        <div class="section-head text-center mb-5">
+            <span class="section-kicker">Orientações</span>
+            <h2 class="section-title">Como podemos ajudar</h2>
+            <p class="section-text">
+                O portal reúne informações sobre turismo em Camaçari e também disponibiliza suporte básico ao usuário.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="help-feature-card h-100">
+                    <div class="help-feature-icon">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h4>Informações turísticas</h4>
+                    <p>
+                        Encontre conteúdos sobre praias, pontos turísticos, roteiros e experiências locais.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="help-feature-card h-100">
+                    <div class="help-feature-icon">
+                        <i class="fa-solid fa-circle-question"></i>
+                    </div>
+                    <h4>Dúvidas sobre o portal</h4>
+                    <p>
+                        Tire dúvidas sobre navegação, busca de conteúdo e uso geral das páginas disponíveis.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="help-feature-card h-100">
+                    <div class="help-feature-icon">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h4>Sugestões e suporte</h4>
+                    <p>
+                        Envie feedbacks, sugestões de melhoria e relatos de dificuldades encontradas no sistema.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="help-bottom py-5">
+    <div class="container">
+        <div class="help-bottom-box text-center">
+            <h2>Ainda precisa de ajuda?</h2>
+            <p>
+                Caso sua dúvida não tenha sido respondida nesta página, utilize a área de contato
+                para falar com a equipe do TurCamaçari.
+            </p>
+            <a asp-controller="Home" asp-action="Contato" class="btn btn-gold px-4">
+                Ir para Contato
+            </a>
+        </div>
+    </div>
+</section>

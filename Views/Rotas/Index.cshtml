@@ -1,0 +1,270 @@
+﻿@{
+    ViewData["Title"] = "Rotas";
+    Layout = "_Layout";
+}
+
+<section class="rotas-hero">
+    <div class="container">
+        <div class="rotas-hero-content text-center">
+            <span class="rotas-badge">Planeje seu passeio</span>
+            <h1 class="rotas-title">Central de Rotas</h1>
+            <p class="rotas-subtitle">
+                Organize melhor seu trajeto, visualize sugestões de passeio e encontre referências
+                para aproveitar melhor as praias e pontos turísticos de Camaçari.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+            <a href="#como-chegar" class="text-decoration-none">
+                <div class="card rotas-card h-100 shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <div class="rotas-card-icon">
+                            <i class="fa-solid fa-location-arrow"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark">Como Chegar</h5>
+                        <p class="text-muted">
+                            Veja orientações gerais para chegar aos principais destinos da região.
+                        </p>
+                        <span class="btn btn-primary mt-auto">Ver seção</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <a href="#mapa-interativo" class="text-decoration-none">
+                <div class="card rotas-card h-100 shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <div class="rotas-card-icon">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark">Mapa Interativo</h5>
+                        <p class="text-muted">
+                            Visualize a região, pontos turísticos e áreas de interesse em destaque.
+                        </p>
+                        <span class="btn btn-primary mt-auto">Ver seção</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <a href="#meus-roteiros" class="text-decoration-none">
+                <div class="card rotas-card h-100 shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <div class="rotas-card-icon">
+                            <i class="fa-solid fa-route"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark">Meus Roteiros</h5>
+                        <p class="text-muted">
+                            Espaço para acompanhar roteiros, preferências e ideias de passeio.
+                        </p>
+                        <span class="btn btn-primary mt-auto">Ver seção</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <a href="#recomendadas" class="text-decoration-none">
+                <div class="card rotas-card h-100 shadow-sm">
+                    <div class="card-body d-flex flex-column">
+                        <div class="rotas-card-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h5 class="fw-bold text-dark">Rotas Recomendadas</h5>
+                        <p class="text-muted">
+                            Descubra sugestões prontas para passeios, praia e turismo local.
+                        </p>
+                        <span class="btn btn-primary mt-auto">Ver seção</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5" id="como-chegar">
+    <div class="rotas-section-box">
+        <div class="section-head mb-4">
+            <span class="section-kicker">Deslocamento</span>
+            <h2 class="section-title">Como Chegar</h2>
+            <p class="section-text">
+                Planeje seu deslocamento com mais tranquilidade e escolha a opção que melhor combina com seu passeio.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="info-box h-100">
+                    <h5>De carro</h5>
+                    <p>
+                        Ideal para quem deseja autonomia durante a viagem, com maior flexibilidade
+                        para visitar praias, pontos turísticos e áreas mais afastadas.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-box h-100">
+                    <h5>Por aplicativo</h5>
+                    <p>
+                        Alternativa prática para deslocamentos rápidos, especialmente para quem
+                        quer circular sem se preocupar com estacionamento.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-box h-100">
+                    <h5>Transporte público</h5>
+                    <p>
+                        Opção econômica para trajetos básicos dentro da cidade e para alguns
+                        deslocamentos regionais, dependendo do destino escolhido.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5" id="mapa-interativo">
+    <div class="rotas-section-box">
+        <div class="section-head mb-4">
+            <span class="section-kicker">Visualização</span>
+            <h2 class="section-title">Mapa Interativo</h2>
+            <p class="section-text">
+                Veja uma referência visual dos principais pontos de interesse e áreas turísticas da região.
+            </p>
+        </div>
+
+        <div class="mapa-box">
+            <div class="row g-0">
+                <div class="col-lg-8">
+                    <div class="mapa-placeholder">
+                        <div class="mapa-overlay">
+                            <div class="mapa-pin pin-1">Guarajuba</div>
+                            <div class="mapa-pin pin-2">Arembepe</div>
+                            <div class="mapa-pin pin-3">Jauá</div>
+                            <div class="mapa-pin pin-4">Barra do Jacuípe</div>
+                        </div>
+                        <div class="mapa-center">
+                            <i class="fa-solid fa-map-location-dot mapa-icon"></i>
+                            <p>Mapa visual da região turística</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="mapa-side-info">
+                        <h5>Locais em destaque</h5>
+                        <ul class="mapa-lista">
+                            <li><i class="fa-solid fa-location-dot"></i> Guarajuba</li>
+                            <li><i class="fa-solid fa-location-dot"></i> Arembepe</li>
+                            <li><i class="fa-solid fa-location-dot"></i> Jauá</li>
+                            <li><i class="fa-solid fa-location-dot"></i> Barra do Jacuípe</li>
+                        </ul>
+
+                        <p class="text-muted mb-0">
+                            Esta área pode futuramente ser integrada com Google Maps ou outro mapa interativo real.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5" id="meus-roteiros">
+    <div class="rotas-section-box">
+        <div class="section-head mb-4">
+            <span class="section-kicker">Organização</span>
+            <h2 class="section-title">Meus Roteiros</h2>
+            <p class="section-text">
+                Espaço pensado para o usuário salvar ideias de passeio, favoritos e combinações de destinos.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="roteiro-card h-100">
+                    <span class="roteiro-tag">Sugestão 1</span>
+                    <h5>Praia e Relax</h5>
+                    <p>
+                        Roteiro voltado para quem quer curtir o litoral, aproveitar o dia com mais calma
+                        e visitar locais com clima leve e agradável.
+                    </p>
+                    <ul>
+                        <li>Manhã em Guarajuba</li>
+                        <li>Almoço próximo à orla</li>
+                        <li>Fim de tarde em Jauá</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="roteiro-card h-100">
+                    <span class="roteiro-tag">Sugestão 2</span>
+                    <h5>Cultura e Experiência Local</h5>
+                    <p>
+                        Opção ideal para quem deseja conhecer melhor a identidade da região,
+                        combinando turismo, cultura e lazer.
+                    </p>
+                    <ul>
+                        <li>Passeio por Arembepe</li>
+                        <li>Paradas em locais tradicionais</li>
+                        <li>Encerramento em ponto turístico próximo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container py-5" id="recomendadas">
+    <div class="rotas-section-box">
+        <div class="section-head mb-4">
+            <span class="section-kicker">Sugestões</span>
+            <h2 class="section-title">Rotas Recomendadas</h2>
+            <p class="section-text">
+                Algumas ideias prontas para ajudar o visitante a aproveitar melhor o tempo e conhecer mais de um local.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4">
+                <div class="info-box h-100">
+                    <h5>Litoral em destaque</h5>
+                    <p>
+                        Rota voltada para quem quer conhecer praias em sequência,
+                        aproveitando diferentes cenários da região.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="info-box h-100">
+                    <h5>Passeio de um dia</h5>
+                    <p>
+                        Opção para visitantes que desejam explorar pontos principais
+                        sem precisar montar um planejamento complexo.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="info-box h-100">
+                    <h5>Turismo e descanso</h5>
+                    <p>
+                        Sugestão equilibrada entre deslocamento leve,
+                        contemplação da paisagem e momentos de lazer.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

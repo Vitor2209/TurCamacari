@@ -1,0 +1,319 @@
+.rotas-hero {
+    background: linear-gradient(135deg, #0d6efd 0%, #0dcaf0 100%);
+    color: #ffffff;
+    padding: 120px 0 80px;
+}
+
+.rotas-hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.rotas-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.rotas-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 16px;
+}
+
+.rotas-subtitle {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.rotas-card {
+    border: 1px solid #e9edf2;
+    border-radius: 22px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.rotas-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.10) !important;
+}
+
+.rotas-card .card-body {
+    padding: 24px;
+}
+
+.rotas-card-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: rgba(13, 110, 253, 0.1);
+    color: #0d6efd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    margin-bottom: 16px;
+}
+
+.rotas-section-box {
+    background: #ffffff;
+    border: 1px solid #e9edf2;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.info-box {
+    background: #f8f9fa;
+    border: 1px solid #e9edf2;
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.info-box h5 {
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.mapa-box {
+    overflow: hidden;
+    border-radius: 24px;
+    border: 1px solid #e9edf2;
+    background: #ffffff;
+}
+
+.mapa-placeholder {
+    position: relative;
+    min-height: 420px;
+    background: linear-gradient(135deg, #eaf4ff, #dff4f8);
+    overflow: hidden;
+}
+
+.mapa-placeholder::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(13, 110, 253, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(13, 110, 253, 0.08) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.mapa-overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.mapa-center {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.mapa-icon {
+    font-size: 4.2rem;
+    color: #0d6efd;
+    margin-bottom: 14px;
+}
+
+.mapa-center p {
+    color: #495057;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.mapa-pin {
+    position: absolute;
+    z-index: 2;
+    background: #ffffff;
+    color: #0d6efd;
+    border: 1px solid #d8e7ff;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    box-shadow: 0 8px 18px rgba(13, 110, 253, 0.10);
+}
+
+.pin-1 {
+    top: 18%;
+    left: 18%;
+}
+
+.pin-2 {
+    top: 30%;
+    right: 20%;
+}
+
+.pin-3 {
+    bottom: 25%;
+    left: 22%;
+}
+
+.pin-4 {
+    bottom: 18%;
+    right: 18%;
+}
+
+.mapa-side-info {
+    height: 100%;
+    padding: 28px;
+    background: #f8f9fa;
+    border-left: 1px solid #e9edf2;
+}
+
+.mapa-side-info h5 {
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #1f2937;
+}
+
+.mapa-lista {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 24px;
+}
+
+.mapa-lista li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #4b5563;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.mapa-lista li i {
+    color: #0d6efd;
+}
+
+.roteiro-card {
+    background: #f8f9fa;
+    border: 1px solid #e9edf2;
+    border-radius: 20px;
+    padding: 24px;
+}
+
+.roteiro-tag {
+    display: inline-block;
+    background: rgba(13, 110, 253, 0.10);
+    color: #0d6efd;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.roteiro-card h5 {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1f2937;
+}
+
+.roteiro-card p {
+    color: #6b7280;
+    line-height: 1.8;
+}
+
+.roteiro-card ul {
+    padding-left: 18px;
+    margin-bottom: 0;
+}
+
+.roteiro-card li {
+    color: #4b5563;
+    margin-bottom: 8px;
+}
+
+#como-chegar,
+#mapa-interativo,
+#meus-roteiros,
+#recomendadas {
+    scroll-margin-top: 100px;
+}
+
+@media (max-width: 991.98px) {
+    .rotas-title {
+        font-size: 2.3rem;
+    }
+
+    .mapa-side-info {
+        border-left: none;
+        border-top: 1px solid #e9edf2;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .rotas-hero {
+        padding: 100px 0 60px;
+    }
+
+    .rotas-title {
+        font-size: 2rem;
+    }
+
+    .rotas-section-box {
+        padding: 22px;
+    }
+
+    .mapa-placeholder {
+        min-height: 320px;
+    }
+
+    .mapa-pin {
+        font-size: 0.75rem;
+        padding: 6px 10px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .rotas-title {
+        font-size: 1.7rem;
+    }
+
+    .rotas-subtitle {
+        font-size: 0.96rem;
+    }
+
+    .mapa-icon {
+        font-size: 3.2rem;
+    }
+
+    .pin-1 {
+        top: 14%;
+        left: 8%;
+    }
+
+    .pin-2 {
+        top: 30%;
+        right: 8%;
+    }
+
+    .pin-3 {
+        bottom: 24%;
+        left: 10%;
+    }
+
+    .pin-4 {
+        bottom: 14%;
+        right: 10%;
+    }
+}

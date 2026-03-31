@@ -1,0 +1,27 @@
+﻿@model TurCamacari.Models.EntrarModels.RedefinirSenhaViewModel
+
+<div class="auth-container">
+    <div class="auth-card">
+        <h3 class="auth-title">Nova Senha</h3>
+        <p class="auth-text">Escolha uma senha forte para sua segurança.</p>
+
+        <form asp-controller="Entrar" asp-action="RedefinirSenha" method="post">
+            @* Campo oculto para o Token de segurança que o banco enviará *@
+            <input type="hidden" asp-for="Token" />
+
+            <div class="form-group mb-3">
+                <label asp-for="NovaSenha">Nova Senha</label>
+                <input asp-for="NovaSenha" class="form-control" type="password" placeholder="••••••••">
+                <span asp-validation-for="NovaSenha" class="text-danger small"></span>
+            </div>
+
+            <div class="form-group mb-4">
+                <label asp-for="ConfirmarSenha">Confirmar Nova Senha</label>
+                <input asp-for="ConfirmarSenha" class="form-control" type="password" placeholder="••••••••">
+                <span asp-validation-for="ConfirmarSenha" class="text-danger small"></span>
+            </div>
+
+            <button type="submit" class="btn-auth-primary w-100">Atualizar Senha</button>
+        </form>
+    </div>
+</div>

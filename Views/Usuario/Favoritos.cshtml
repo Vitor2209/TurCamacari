@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Favoritos";
+    Layout = "_Layout";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/usuario.css" />
+}
+
+<section class="container py-5">
+    <div class="mb-4">
+        <h1 class="fw-bold">Favoritos</h1>
+        <p class="text-muted">
+            Estes são os lugares e experiências que você salvou.
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="fw-bold">Guarajuba</h5>
+                    <p class="text-muted">Praia favorita salva.</p>
+                    <a asp-controller="Praias" asp-action="Guarajuba" class="btn btn-outline-primary">
+                        Ver detalhes
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="fw-bold">Rota das Praias</h5>
+                    <p class="text-muted">Roteiro recomendado salvo.</p>
+                    <a asp-controller="Rotas" asp-action="Recomendadas" class="btn btn-outline-primary">
+                        Ver detalhes
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

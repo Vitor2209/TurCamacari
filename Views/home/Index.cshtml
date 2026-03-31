@@ -1,0 +1,443 @@
+﻿@model TurCamacari.Models.HomeModel.IndexViewModel
+
+@{
+    ViewData["Title"] = "TurCamaçari";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+}
+
+<section class="hero-main">
+    <div class="hero-overlay"></div>
+
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-left">
+                <span class="hero-chip">Portal oficial de turismo</span>
+                <h1 class="hero-title">
+                    Descubra o melhor de <span>Camaçari</span>
+                </h1>
+                <p class="hero-description">
+                    Explore praias, cultura, lazer e experiências marcantes em um dos destinos mais interessantes do
+                    litoral baiano.
+                    Encontre informações organizadas para planejar melhor sua visita.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#praias" class="btn btn-gold btn-lg px-4">Explorar praias</a>
+                    <a href="#rotas" class="btn btn-outline-light btn-lg px-4">Ver rotas</a>
+                </div>
+
+                <div class="hero-mini-info">
+                    <div class="hero-mini-card">
+                        <strong>@Model.Praias.Count</strong>
+                        <span>Praias em destaque</span>
+                    </div>
+                    <div class="hero-mini-card">
+                        <strong>@Model.PontosTuristicos.Count</strong>
+                        <span>Pontos turísticos</span>
+                    </div>
+                    <div class="hero-mini-card">
+                        <strong>@Model.Rotas.Count</strong>
+                        <span>Rotas de apoio</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-search-box">
+                    <h5>Encontre seu próximo destino</h5>
+                    <p>Pesquise praias, pontos turísticos, roteiros ou temas de interesse.</p>
+
+                    <form asp-controller="Home" asp-action="Index" method="get">
+                        <div class="mb-3">
+                            <input type="text" name="busca" class="form-control hero-input"
+                                   placeholder="Pesquise praias, pontos turísticos, roteiros ou destaques" />
+                        </div>
+
+                        <div class="row g-2">
+                            <div class="col-sm-6">
+                                <select class="form-select hero-select">
+                                    <option>Tipo de passeio</option>
+                                    <option>Família</option>
+                                    <option>Sozinho</option>
+                                    <option>Aventura</option>
+                                    <option>Cultura</option>
+                                </select>
+                            </div>
+                            <div class="col-sm-6">
+                                <select class="form-select hero-select">
+                                    <option>Perfil</option>
+                                    <option>Praia</option>
+                                    <option>Turismo</option>
+                                    <option>Roteiro</option>
+                                    <option>Lazer</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold w-100 mt-3 hero-search-btn">
+                            Explorar agora
+                        </button>
+                    </form>
+
+                    <div class="hero-tags">
+                        @foreach (var praia in Model.Praias.Take(4))
+                        {
+                            <span>@praia.Nome</span>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-clean" id="sobre">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <span class="section-kicker">Sobre o portal</span>
+                <h2 class="section-title">Informações turísticas em um só lugar</h2>
+                <p class="section-text">
+                    O TurCamaçari nasce como um guia completo para explorar o melhor da cidade, reunindo praias, pontos
+                    turísticos, rotas e experiências únicas em um só lugar, tornando o planejamento da sua visita mais
+                    simples, rápido e inspirador.
+                </p>
+                <p class="section-text">
+                    Aqui, o visitante encontra tudo o que precisa para explorar a região: descobre novos destinos,
+                    conhece atrações imperdíveis, organiza seus passeios e vivencia, de forma clara, todo o potencial
+                    turístico local.
+                </p>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="feature-panel">
+                    <h5>O que você encontra aqui</h5>
+
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-umbrella-beach"></i>
+                            <span>Praias mais conhecidas de Camaçari</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-camera-retro"></i>
+                            <span>Pontos turísticos e locais de interesse</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-route"></i>
+                            <span>Sugestões de rotas e planejamento</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Conteúdo introdutório para turistas e visitantes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-clean section-soft" id="praias">
+    <div class="container">
+        <div class="section-head text-center">
+            <span class="section-kicker">Praias</span>
+            <h2 class="section-title">Praias de Camaçari</h2>
+            <p class="section-text">
+                Conheça algumas das praias mais procuradas da região, com opções para relaxar, passear e aproveitar o
+                litoral.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var praia in Model.Praias)
+            {
+                <div class="col-md-6 col-xl-3">
+                    <div class="clean-card h-100">
+                        <div class="clean-card-image-wrap">
+                            <img src="@Url.Content(praia.ImagemBanner)" class="clean-card-image" alt="@praia.Nome" /> <span
+                            class="image-badge">Praia</span>
+                        </div>
+
+                        <div class="clean-card-body d-flex flex-column">
+                            <div class="card-stars mb-2">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <h5 class="clean-card-title">@praia.Nome</h5>
+                            <p class="clean-card-text">@praia.Descricao</p>
+
+                            <div class="mt-auto">
+                                <a href="#rotas" class="btn btn-outline-gold w-100">
+                                    Planejar visita
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section-clean" id="pontos">
+    <div class="container">
+        <div class="section-head text-center">
+            <span class="section-kicker">Turismo</span>
+            <h2 class="section-title">Destaques de Turismo em Camaçari</h2>
+            <p class="section-text">
+                Locais importantes para quem deseja conhecer melhor a cidade, seus atrativos e seus arredores.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var ponto in Model.PontosTuristicos)
+            {
+                <div class="col-md-6 col-xl-3">
+                    <div class="clean-card h-100">
+                        <div class="clean-card-image-wrap">
+                            <img src="@ponto.Imagem" class="clean-card-image" alt="@ponto.Nome" />
+                            <span class="image-badge image-badge-alt">Turismo</span>
+                        </div>
+
+                        <div class="clean-card-body d-flex flex-column">
+                            <h5 class="clean-card-title">@ponto.Nome</h5>
+                            <p class="clean-card-text">@ponto.Descricao</p>
+
+                            <div class="mt-auto">
+                                <a href="#destaques" class="btn btn-outline-gold w-100">
+                                    Explorar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+
+<section class="section-clean" id="pontos">
+    <div class="container">
+        <div class="section-head text-center">
+            <span class="section-kicker">Turismo</span>
+            <h2 class="section-title">Onde comer em Camaçari?</h2>
+            <p class="section-text">
+                Explore sabores únicos e experiências gastronômicas inesquecíveis em Camaçari, com opções que vão do
+                tradicional ao contemporâneo, perfeitas para todos os gostos.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var ponto in Model.PontosTuristicos)
+            {
+                <div class="col-md-6 col-xl-3">
+                    <div class="clean-card h-100">
+                        <div class="clean-card-image-wrap">
+                            <img src="@ponto.Imagem" class="clean-card-image" alt="@ponto.Nome" />
+                            <span class="image-badge image-badge-alt">Turismo</span>
+                        </div>
+
+                        <div class="clean-card-body d-flex flex-column">
+                            <h5 class="clean-card-title">@ponto.Nome</h5>
+                            <p class="clean-card-text">@ponto.Descricao</p>
+
+                            <div class="mt-auto">
+                                <a href="#destaques" class="btn btn-outline-gold w-100">
+                                    Explorar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section-clean section-soft" id="rotas">
+    <div class="container">
+        <div class="section-head text-center">
+            <span class="section-kicker">Planejamento</span>
+            <h2 class="section-title">Rotas e sugestões de passeio</h2>
+            <p class="section-text">
+                Organize melhor seu trajeto e visualize ideias de passeio para aproveitar mais de um local.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var rota in Model.Rotas)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="clean-card clean-card-center h-100">
+                        <div class="clean-card-body d-flex flex-column">
+                            <div class="route-icon">
+                                <i class="@rota.Icone"></i>
+                            </div>
+
+                            <h5 class="clean-card-title">@rota.Nome</h5>
+                            <p class="clean-card-text">@rota.Descricao</p>
+
+                            <div class="mt-auto">
+                                <a asp-controller="Home" asp-action="Contato" class="btn btn-gold w-100">
+                                    Solicitar orientação
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section-clean" id="destaques">
+    <div class="container">
+        <div class="section-head text-center">
+            <span class="section-kicker">Destaques</span>
+            <h2 class="section-title">Experiências e conteúdos em destaque</h2>
+            <p class="section-text">
+                Uma seleção de temas para enriquecer a página inicial e apresentar melhor o potencial turístico de
+                Camaçari.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var destaque in Model.Destaques)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="clean-card h-100">
+                        <div class="clean-card-image-wrap">
+                            <img src="@destaque.Imagem" class="clean-card-image clean-card-image-large"
+                                 alt="@destaque.Nome" />
+                            <span class="image-badge image-badge-gold">Destaque</span>
+                        </div>
+
+                        <div class="clean-card-body d-flex flex-column">
+                            <h5 class="clean-card-title">@destaque.Nome</h5>
+                            <p class="clean-card-text">@destaque.Descricao</p>
+
+                            <div class="mt-auto">
+                                <a asp-controller="Home" asp-action="CentralDeAjuda" class="btn btn-gold w-100">
+                                    Saiba mais
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section-clean section-soft" id="feedbacks">
+    <div class="container">
+        <div class="section-head text-center">
+            <span class="section-kicker">Depoimentos</span>
+            <h2 class="section-title">O que estão falando</h2>
+            <p class="section-text">
+                Alguns feedbacks sobre a experiência de navegação e planejamento no portal.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var depoimento in Model.Depoimentos)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card h-100">
+                        <div class="card-stars mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <p class="testimonial-text">
+                            “@depoimento.Texto”
+                        </p>
+
+                        <div class="testimonial-user">
+                            <div class="testimonial-avatar">
+                                @depoimento.Nome.Substring(0, 1)
+                            </div>
+                            <div>
+                                <strong>@depoimento.Nome</strong>
+                                <div class="testimonial-role">Visitante</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="section-clean" id="deixe-feedback">
+    <div class="container">
+        <div class="feedback-box">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                    <span class="section-kicker">Participação</span>
+                    <h2 class="section-title">Deixe seu feedback</h2>
+                    <p class="section-text">
+                        Sua opinião ajuda a melhorar o portal e tornar a experiência de navegação ainda mais útil para
+                        turistas e visitantes.
+                    </p>
+                </div>
+
+                <div class="col-lg-6">
+                    <form class="feedback-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control clean-input" placeholder="Seu nome" />
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email" class="form-control clean-input" placeholder="Seu e-mail" />
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control clean-input" rows="4"
+                                      placeholder="Escreva seu feedback"></textarea>
+                        </div>
+
+                        <button type="button" class="btn btn-gold w-100">
+                            Enviar feedback
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-clean" id="contato-rapido">
+    <div class="container">
+        <div class="cta-banner">
+            <div class="cta-banner-content">
+                <span class="section-kicker text-white">Atendimento</span>
+                <h2>Precisa de ajuda para planejar?</h2>
+                <p>
+                    Entre em contato com a equipe do TurCamaçari para tirar dúvidas,
+                    obter orientações e encontrar informações úteis para sua visita.
+                </p>
+
+                <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                    <a asp-controller="Home" asp-action="Contato" class="btn btn-light px-4">
+                        Falar com a equipe
+                    </a>
+                    <a asp-controller="Home" asp-action="CentralDeAjuda" class="btn btn-outline-light px-4">
+                        Central de ajuda
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

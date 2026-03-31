@@ -1,0 +1,119 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = TurCamacari
+build_property.RootNamespace = TurCamacari
+build_property.ProjectDir = C:\Users\admin\Downloads\TurCamacari\TurCamacari\TurCamacari\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\admin\Downloads\TurCamacari\TurCamacari\TurCamacari
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Entrar/AcessoNegado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmFyXEFjZXNzb05lZ2Fkby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Entrar/ConfirmacaoEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmFyXENvbmZpcm1hY2FvRW1haWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Entrar/EsqueciSenha.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmFyXEVzcXVlY2lTZW5oYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Entrar/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmFyXExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Entrar/RedefinirSenha.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmFyXFJlZGVmaW5pclNlbmhhLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Entrar/Registro.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW50cmFyXFJlZ2lzdHJvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/home/CentralDeAjuda.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcaG9tZVxDZW50cmFsRGVBanVkYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/home/Contato.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcaG9tZVxDb250YXRvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcaG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcaG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/home/SobreNos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcaG9tZVxTb2JyZU5vcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Rotas/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUm90YXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/TurCamacari/AgendaCultural.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVyQ2FtYWNhcmlcQWdlbmRhQ3VsdHVyYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/TurCamacari/GaleriaViva.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVyQ2FtYWNhcmlcR2FsZXJpYVZpdmEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/TurCamacari/Gastronomia.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVyQ2FtYWNhcmlcR2FzdHJvbm9taWEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/TurCamacari/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHVyQ2FtYWNhcmlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Usuario/ConquistasUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDb25xdWlzdGFzVXN1YXJpby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Usuario/Favoritos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xGYXZvcml0b3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Usuario/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Usuario/MeusFeedbacks.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xNZXVzRmVlZGJhY2tzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/admin/Downloads/TurCamacari/TurCamacari/TurCamacari/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jzddjf21cq

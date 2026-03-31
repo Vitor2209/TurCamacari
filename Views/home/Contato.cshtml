@@ -1,0 +1,187 @@
+﻿@{
+    ViewData["Title"] = "Contato - TurCamaçari";
+}
+
+<section class="contact-hero">
+    <div class="container">
+        <div class="contact-hero-content text-center">
+            <span class="contact-badge">Atendimento TurCamaçari</span>
+            <h1 class="contact-title">Entre em contato conosco</h1>
+            <p class="contact-subtitle">
+                Estamos disponíveis para tirar dúvidas, receber sugestões e ajudar você a encontrar
+                informações sobre praias, roteiros, pontos turísticos e experiências em Camaçari.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+                <div class="contact-info-card h-100">
+                    <h3 class="contact-card-title">Canais de atendimento</h3>
+                    <p class="contact-card-text">
+                        Fale com a equipe do TurCamaçari pelos canais abaixo.
+                    </p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h6>Telefone</h6>
+                            <p>(71) 3456-7890</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h6>WhatsApp</h6>
+                            <p>(71) 99999-1234</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h6>E-mail</h6>
+                            <p>contato@turcamacari.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h6>Endereço</h6>
+                            <p>Centro, Camaçari - Bahia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="contact-form-card">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="mini-info-box">
+                                <h5>Horário de atendimento</h5>
+                                <p>Segunda a sexta: 08h às 17h</p>
+                                <p>Sábado: 08h às 12h</p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mini-info-box">
+                                <h5>Redes sociais</h5>
+                                <div class="social-links">
+                                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+                                    <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i> YouTube</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="my-4" />
+
+                    <h3 class="contact-card-title mb-3">Envie sua mensagem</h3>
+                    <p class="contact-card-text mb-4">
+                        Preencha o formulário abaixo para entrar em contato com a nossa equipe.
+                    </p>
+
+                    <form id="contactForm">
+    <div class="row g-3">
+        <div class="col-md-6">
+            <label class="form-label">Nome</label>
+            <input id="name" type="text" class="form-control contact-input" placeholder="Digite seu nome" required />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">E-mail</label>
+            <input id="email" type="email" class="form-control contact-input" placeholder="Digite seu e-mail" required />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Telefone</label>
+            <input id="phone" type="text" class="form-control contact-input" placeholder="(00) 00000-0000" />
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Assunto</label>
+            <input id="subject" type="text" class="form-control contact-input" placeholder="Assunto da mensagem" required />
+        </div>
+
+        <div class="col-12">
+            <label class="form-label">Mensagem</label>
+            <textarea id="message" class="form-control contact-input" rows="6" placeholder="Digite sua mensagem" required></textarea>
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-gold px-4">
+                Enviar mensagem
+            </button>
+        </div>
+    </div>
+</form>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const data = {
+        name: document.getElementById("name").value,
+        email: document.getElementById("email").value,
+        phone: document.getElementById("phone").value,
+        subject: document.getElementById("subject").value,
+        message: document.getElementById("message").value
+    };
+
+    try {
+        const response = await fetch("http://localhost:3000/contact", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(data)
+        });
+
+        const result = await response.json();
+
+        alert("Mensagem enviada com sucesso! ✅");
+
+        document.getElementById("contactForm").reset();
+
+    } catch (error) {
+        console.error(error);
+        alert("Erro ao enviar mensagem ❌");
+    }
+});
+</script>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="contact-extra py-5">
+    <div class="container">
+        <div class="contact-extra-box text-center">
+            <h2>Atendimento para turistas e visitantes</h2>
+            <p>
+                O TurCamaçari busca facilitar o acesso a informações sobre turismo, lazer e pontos de interesse
+                da região. Entre em contato para obter orientações gerais, enviar sugestões ou relatar dificuldades
+                encontradas no portal.
+            </p>
+        </div>
+    </div>
+</section>
